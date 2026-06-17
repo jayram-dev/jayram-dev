@@ -15,7 +15,7 @@
 
 ### *Building Systems That Scale • Writing Code That Matters* 🚀
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=jayram704.jayram704&left_color=00D9FF&right_color=000000&style=flat-square" alt="Profile Views"/>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=jayram-dev.jayram-dev&left_color=00D9FF&right_color=000000&style=flat-square" alt="Profile Views"/>
 
 </div>
 
@@ -99,9 +99,9 @@ Analysis     ███████░░░ 75%
 
 <br/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=jayram704&layout=compact&langs_count=8&theme=dark&bg_color=000000&title_color=00D9FF&text_color=ffffff&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=jayram-dev&layout=compact&langs_count=8&theme=dark&bg_color=000000&title_color=00D9FF&text_color=ffffff&hide_border=true"/>
 
-<img height="180em" src="https://streak-stats.demolab.com?user=jayram704&theme=dark&hide_border=true&background=000000&stroke=00D9FF&ring=00D9FF&fire=FF0000&currStreakNum=00D9FF&dates=ffffff"/>
+<img height="180em" src="https://streak-stats.demolab.com?user=jayram-dev&theme=dark&hide_border=true&background=000000&stroke=00D9FF&ring=00D9FF&fire=FF0000&currStreakNum=00D9FF&dates=ffffff"/>
 
 </div>
 
@@ -250,7 +250,7 @@ const roadmap = {
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-00D9FF?style=for-the-badge&logo=linkedin&logoColor=000000&labelColor=000000)](https://www.linkedin.com/in/jayram-thakur-219414256/)
-[![GitHub](https://img.shields.io/badge/GitHub-00D9FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=000000)](https://github.com/jayram704)
+[![GitHub](https://img.shields.io/badge/GitHub-00D9FF?style=for-the-badge&logo=github&logoColor=000000&labelColor=000000)](https://github.com/jayram-dev)
 [![Email](https://img.shields.io/badge/Email-00D9FF?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=000000)](mailto:jayramthakur704@gmail.com)
 [![Phone](https://img.shields.io/badge/Call%20Me-00D9FF?style=for-the-badge&logo=phone&logoColor=000000&labelColor=000000)](tel:+917843032571)
 
